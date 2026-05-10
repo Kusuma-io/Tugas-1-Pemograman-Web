@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracking Pengiriman | SITTA Bahan Ajar UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <img
+          src="assets/logo-ut.png"
+          alt="Logo UT"
+          class="mini-logo"
+          onerror="this.style.display = 'none'"
+        />
+        <div>
+          <h1>Tracking Pengiriman</h1>
+          <p>Cari status Delivery Order bahan ajar</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a class="active" href="tracking.html">Tracking</a>
+        <a href="stok.html">Stok</a>
+        <button id="logoutBtn" class="btn btn-outline">Logout</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <div class="section-title">
+          <h2>Cari Delivery Order</h2>
+          <p>
+            Masukkan Nomor Delivery Order, contoh:
+            <strong>2023001234</strong> atau <strong>2023005678</strong>.
+          </p>
+        </div>
+        <div class="search-box">
+          <input
+            type="text"
+            id="nomorDO"
+            placeholder="Masukkan Nomor Delivery Order"
+          />
+          <button id="cariDO" class="btn btn-primary">Cari</button>
+        </div>
+      </section>
+
+      <section id="trackingResult" class="panel result-panel hidden"></section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

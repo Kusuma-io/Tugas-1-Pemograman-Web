@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | SITTA Bahan Ajar UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <img
+          src="assets/logo-ut.png"
+          alt="Logo UT"
+          class="mini-logo"
+          onerror="this.style.display = 'none'"
+        />
+        <div>
+          <h1>SITTA Bahan Ajar</h1>
+          <p>Dashboard UT-Daerah</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="tracking.html">Tracking</a>
+        <a href="stok.html">Stok</a>
+        <button id="logoutBtn" class="btn btn-outline">Logout</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero-card">
+        <div>
+          <p class="eyebrow" id="tanggalHariIni"></p>
+          <h2 id="greetingText">Selamat datang</h2>
+          <p id="userInfo">
+            Kelola pemesanan bahan ajar, tracking pengiriman, laporan, dan
+            histori transaksi.
+          </p>
+        </div>
+        <div class="hero-badge">UT-Daerah</div>
+      </section>
+
+      <section class="menu-grid">
+        <a class="menu-card" href="stok.html">
+          <span class="menu-icon">📚</span>
+          <h3>Informasi Bahan Ajar</h3>
+          <p>Lihat stok bahan ajar yang tersedia di setiap lokasi.</p>
+        </a>
+        <a class="menu-card" href="tracking.html">
+          <span class="menu-icon">🚚</span>
+          <h3>Tracking Pengiriman</h3>
+          <p>Cek status pengiriman berdasarkan Nomor Delivery Order.</p>
+        </a>
+        <a class="menu-card" href="#laporan">
+          <span class="menu-icon">📊</span>
+          <h3>Laporan</h3>
+          <p>Monitoring progress DO dan rekap bahan ajar.</p>
+        </a>
+        <a class="menu-card" href="#histori">
+          <span class="menu-icon">🧾</span>
+          <h3>Histori Transaksi Bahan Ajar</h3>
+          <p>Lihat riwayat transaksi dan pengiriman bahan ajar.</p>
+        </a>
+      </section>
+
+      <section id="laporan" class="content-grid two-column">
+        <div class="panel">
+          <div class="section-title">
+            <h2>Monitoring Progress DO Bahan Ajar</h2>
+            <p>Simulasi progress berdasarkan data dummy.</p>
+          </div>
+          <div id="monitoringDO"></div>
+        </div>
+
+        <div class="panel">
+          <div class="section-title">
+            <h2>Rekap Bahan Ajar</h2>
+            <p>Ringkasan jumlah item dan total stok.</p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span>Total Judul</span>
+              <strong id="totalJudul">0</strong>
+            </div>
+            <div class="stat-card">
+              <span>Total Stok</span>
+              <strong id="totalStok">0</strong>
+            </div>
+          </div>
+          <table class="data-table compact">
+            <thead>
+              <tr>
+                <th>Kode Barang</th>
+                <th>Nama Barang</th>
+                <th>Stok</th>
+              </tr>
+            </thead>
+            <tbody id="rekapBahanAjar"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="histori" class="panel">
+        <div class="section-title">
+          <h2>Histori Transaksi Bahan Ajar</h2>
+          <p>Riwayat transaksi pengiriman yang tersedia.</p>
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Nomor DO</th>
+              <th>Nama Mahasiswa</th>
+              <th>Status</th>
+              <th>Ekspedisi</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="historiTransaksi"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

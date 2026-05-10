@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | SITTA Bahan Ajar UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="login-body">
+    <main class="login-wrapper">
+      <section class="login-card">
+        <div class="brand-area">
+          <img
+            src="assets/logo-ut.png"
+            alt="Logo UT"
+            class="logo"
+            onerror="this.style.display = 'none'"
+          />
+          <div>
+            <h1>SITTA</h1>
+            <p>Sistem Pemesanan Bahan Ajar Universitas Terbuka</p>
+          </div>
+        </div>
+
+        <form id="loginForm" class="form-box">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Masukkan email"
+            required
+          />
+
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Masukkan password"
+            required
+          />
+
+          <button type="submit" class="btn btn-primary full">Login</button>
+        </form>
+
+        <div class="login-actions">
+          <button class="link-button" data-modal="forgotModal">
+            Lupa Password
+          </button>
+          <button class="link-button" data-modal="registerModal">Daftar</button>
+        </div>
+
+        <div class="demo-box">
+          <strong>Akun demo:</strong><br />
+          admin@ut.ac.id / admin123
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="forgotModal">
+      <div class="modal-content">
+        <button class="modal-close" data-close>&times;</button>
+        <h2>Lupa Password</h2>
+        <p>
+          Masukkan email UT-Daerah Anda. Link reset password akan dikirimkan
+          oleh administrator.
+        </p>
+        <input type="email" placeholder="contoh: admin@ut.ac.id" />
+        <button class="btn btn-primary full" data-close>
+          Kirim Permintaan
+        </button>
+      </div>
+    </div>
+
+    <div class="modal" id="registerModal">
+      <div class="modal-content">
+        <button class="modal-close" data-close>&times;</button>
+        <h2>Daftar Akun</h2>
+        <p>Form pendaftaran akun UT-Daerah.</p>
+        <input type="text" placeholder="Nama lengkap" />
+        <input type="email" placeholder="Email" />
+        <input type="text" placeholder="Lokasi UPBJJ" />
+        <button class="btn btn-primary full" data-close>Daftar</button>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
